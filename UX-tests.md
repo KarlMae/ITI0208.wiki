@@ -43,3 +43,9 @@
 - Editing is complex without knowing how the application works;
 - A lot of scrolling until finding the save button;
 - A huge security risk as a bot could fill the database.
+
+### 4. Exercise view
+
+#### Pros
+- Two test users really liked the concept of saving training progress
+on the go during workout
